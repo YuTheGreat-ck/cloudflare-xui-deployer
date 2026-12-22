@@ -2860,7 +2860,7 @@ def delete_managed_inbounds(
 
 
 def build_links(user_uuid: str, domain: str, routes: List[Dict[str, Any]]) -> Dict[str, str]:
-    base_url = f"https://yx-auto-2026.samplemckee5595.workers.dev/{user_uuid}/sub"
+    base_url = f"https://api.myrrs.dpdns.org//{user_uuid}/sub"
     common = {
         "domain": domain,
         "epd": "yes",
